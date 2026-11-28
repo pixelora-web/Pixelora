@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday!</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #160b35, #542080, #c04b91);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+      padding: 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 520px;
+      padding: 45px 25px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 25px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 15px 50px rgba(0,0,0,0.25);
+      position: relative;
+      z-index: 2;
+    }
+
+    .cake {
+      font-size: 85px;
+      margin-bottom: 20px;
+      animation: bounce 2s infinite;
+    }
+
+    h1 {
+      font-size: clamp(30px, 7vw, 48px);
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #f4dffb;
+      line-height: 1.7;
+      margin-bottom: 25px;
+    }
+
+    button {
+      border: none;
+      background: white;
+      color: #702b91;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.06);
+      box-shadow: 0 5px 20px #ffffff55;
+    }
+
+    #message {
+      display: none;
+      margin-top: 25px;
+      padding: 18px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 15px;
+      line-height: 1.8;
+    }
+
+    .confetti {
+      position: fixed;
+      top: -20px;
+      font-size: 24px;
+      animation: fall linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes bounce {
+      50% { transform: translateY(-12px); }
+    }
+
+    @keyframes fall {
+      to { transform: translateY(110vh) rotate(360deg); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <div class="cake">🎂</div>
+
+    <h1>Happy Birthday!</h1>
+
+    <p>
+      Today is all about you!  
+      May your day be filled with happiness,
+      laughter and beautiful memories.
+    </p>
+
+    <button onclick="showMessage()">
+      Open Your Surprise 🎁
+    </button>
+
+    <div id="message">
+      <h2>🎉 You Are Special! 🎉</h2>
+      <p>
+        Wishing you a year full of dreams,
+        success and unforgettable moments.
+        Keep shining!
+      </p>
+      <div style="font-size:35px">💜✨🎈</div>
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+
+    const emojis = ["🎉", "✨", "🎈", "💜", "⭐"];
+
+    for (let i = 0; i < 25; i++) {
+      const item = document.createElement("div");
+      item.className = "confetti";
+      item.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      item.style.left = Math.random() * 100 + "vw";
+      item.style.animationDuration = (4 + Math.random() * 5) + "s";
+      item.style.animationDelay = Math.random() * 5 + "s";
+      document.body.appendChild(item);
+    }
+  </script>
+
+</body>
+</html>

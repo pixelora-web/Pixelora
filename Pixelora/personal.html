@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Morgan | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0b0b12;
+  color: white;
+}
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #242432;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #a78bfa;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 10%;
+}
+
+.hero span {
+  color: #a78bfa;
+  font-size: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 75px);
+  margin: 20px 0;
+}
+
+.hero p {
+  color: #aaa;
+  max-width: 550px;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  background: #8b5cf6;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 30px;
+  width: fit-content;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+h2 {
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+
+.about p {
+  color: #aaa;
+  line-height: 1.9;
+  max-width: 700px;
+}
+
+.skills, .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.item {
+  background: #171722;
+  padding: 30px;
+  border: 1px solid #29293a;
+  border-radius: 12px;
+}
+
+.item h3 {
+  color: #a78bfa;
+  margin-bottom: 12px;
+}
+
+.item p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+  border-top: 1px solid #242432;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav a {
+    margin: 0 8px;
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Alex.</div>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <span>Hello, I'm Alex Morgan</span>
+
+  <h1>Creative Developer<br>Building Digital Ideas.</h1>
+
+  <p>
+    I design and develop modern digital experiences
+    that help brands and businesses stand out.
+  </p>
+
+  <a href="#projects" class="btn">Explore My Work</a>
+</div>
+
+<section class="about" id="about">
+  <h2>About Me</h2>
+
+  <p>
+    I'm a passionate developer who loves creating
+    beautiful websites and meaningful digital experiences.
+    I focus on clean design, smooth functionality,
+    and modern technologies.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+
+  <div class="skills">
+    <div class="item"><h3>HTML</h3><p>Web Structure</p></div>
+    <div class="item"><h3>CSS</h3><p>Modern Styling</p></div>
+    <div class="item"><h3>JavaScript</h3><p>Interactive Websites</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured Projects</h2>
+
+  <div class="projects">
+    <div class="item">
+      <h3>Creative Website</h3>
+      <p>A modern website with a unique design.</p>
+    </div>
+
+    <div class="item">
+      <h3>Business Landing Page</h3>
+      <p>A professional landing page for a brand.</p>
+    </div>
+
+    <div class="item">
+      <h3>Personal Brand</h3>
+      <p>A digital space to showcase creativity.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Let's Work Together</h2>
+  <p style="color:#aaa;">Have a project in mind? Let's connect.</p>
+  <a href="mailto:hello@example.com" class="btn">Contact Me</a>
+</section>
+
+<footer>
+  © 2026 Alex Morgan. All Rights Reserved.
+</footer>
+
+</body>
+</html>
